@@ -217,12 +217,6 @@ A full-stack support ticket management application for customers, agents and adm
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Indraik&amp;theme=tokyonight" alt="Most committed languages" width="49%" />
 </p>
 
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Indraik&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity" width="100%" />
-</p>
-
 ### Contribution Streak
 
 <p align="center">
